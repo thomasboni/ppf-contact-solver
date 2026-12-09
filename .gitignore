@@ -195,3 +195,6 @@ suite_results.json
 crates/ppf-cts-compute/rocm/build/
 
 /sim-time-history/
+
+# GitHub workflow dependency lockfile, kept in the repository on purpose
+!.github/workflows/actions.lock
